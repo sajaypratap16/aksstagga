@@ -46,7 +46,7 @@ export default function SiteHeader() {
   return (
     <header className={`${styles.header} ${isHome ? "" : styles.interior} ${isScrolled ? styles.scrolled : ""} ${isOpen ? styles.menuOpen : ""}`}>
       <a className={styles.wordmark} href="/" aria-label="AKSSTAGGA home">
-        <span className={styles.seal}>A</span><span>AKSSTAGGA</span>
+        <Image className={styles.emblem} src="/images/aksstagga-emblem.png" alt="" width={58} height={43} priority/><span>AKSSTAGGA</span>
       </a>
       <a className={styles.appointment} href="/contact">Private appointment <ArrowUpRight size={14}/></a>
       <button className={styles.selectionButton} type="button" aria-label={`Open atelier selection, ${items.length} pieces`} onClick={() => setSelectionOpen(true)}><ShoppingBag size={17}/><span>Selection</span><b>{items.length}</b></button>
@@ -66,6 +66,7 @@ export default function SiteHeader() {
             id="site-navigation"
             className={styles.navigation}
             aria-label="Main navigation"
+            onClick={(event) => { if (event.target === event.currentTarget) setIsOpen(false); }}
             initial={{ y: -10 }}
             animate={{ y: 0 }}
             exit={{ y: -10 }}

@@ -3,11 +3,12 @@
 .scrolled{padding-block:.65rem;background:rgb(255 248 231 / 96%);backdrop-filter:blur(12px);color:var(--color-deep-burgundy);border-color:rgb(81 22 41 / 10%)}
 .menuOpen{z-index:100;background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-color:transparent!important;color:var(--color-warm-ivory)!important}
 .wordmark{position:relative;z-index:22;color:inherit;font-family:var(--font-family-brand);font-size:.85rem;letter-spacing:.2em;text-decoration:none;display:flex;align-items:center;gap:.65rem}
+.emblem{width:58px;height:43px;object-fit:contain;flex:none}
 .seal{width:30px;height:30px;display:grid;place-items:center;border:1px solid currentColor;font:400 17px var(--font-family-display);letter-spacing:0}
 .appointment{display:inline-flex;align-items:center;gap:.5rem;margin-left:auto;margin-right:1.1rem;color:inherit;font-size:.59rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgb(198 154 89 / 65%);padding:.55rem 0}
 .menuButton{position:relative;z-index:22;display:grid;width:44px;height:44px;place-items:center;border:0;background:transparent;color:inherit;cursor:pointer}
 .menuButton svg{width:22px;height:22px;stroke-width:1.4}
-.navigation{position:fixed;z-index:101;inset:0;width:100vw;height:100vh;height:100dvh;box-sizing:border-box;overflow-y:auto;display:grid;align-items:center;justify-items:center;padding:5rem var(--page-gutter) 3rem;background-color:#111;color:var(--color-warm-ivory);isolation:isolate}
+.navigation{position:fixed;z-index:1;inset:0;width:100vw;height:100vh;height:100dvh;box-sizing:border-box;overflow-y:auto;display:grid;align-items:center;justify-items:center;padding:5rem var(--page-gutter) 3rem;background-color:#111;color:var(--color-warm-ivory);isolation:isolate}
 .navigationInner{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;width:min(100%,70rem);gap:clamp(2rem,7vw,7rem)}
 .menuEditorial{position:relative;min-height:min(65vh,590px);overflow:hidden;display:flex;flex-direction:column;justify-content:end;padding:2rem;isolation:isolate}
 .menuEditorial::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(0deg,rgb(17 17 17 / 83%),transparent 72%)}
