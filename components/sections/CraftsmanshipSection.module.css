@@ -1,0 +1,78 @@
+.section {
+  position: relative;
+  display: flex;
+  min-height: clamp(20rem, 34vw, 31rem);
+  align-items: center;
+  overflow: hidden;
+  background: var(--color-obsidian);
+  color: var(--color-warm-ivory);
+}
+
+.image {
+  object-fit: cover;
+  object-position: 35% center;
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(17 17 17 / 4%) 0%, rgb(17 17 17 / 10%) 42%, rgb(17 17 17 / 88%) 71%, rgb(17 17 17 / 96%) 100%);
+}
+
+.copy {
+  position: relative;
+  z-index: 1;
+  width: min(27rem, 38%);
+  margin-left: 64%;
+  padding: 3rem 2rem 3rem 0;
+}
+
+.copy h2 {
+  margin: 0;
+  color: var(--color-warm-ivory);
+  font-family: var(--font-family-display);
+  font-size: clamp(2.4rem, 4vw, 4.1rem);
+  font-weight: 400;
+  line-height: 0.98;
+}
+
+.copy h2 em {
+  font-weight: 400;
+}
+
+.rule {
+  display: block;
+  width: 3.5rem;
+  height: 1px;
+  margin: 1.1rem 0;
+  background: var(--color-champagne-gold);
+}
+
+.copy p {
+  max-width: 21rem;
+  margin: 0 0 1.4rem;
+  color: rgb(248 237 218 / 88%);
+  font-size: var(--font-size-sm);
+  line-height: 1.65;
+}
+
+@media (max-width: 720px) {
+  .section {
+    min-height: 29rem;
+    align-items: flex-end;
+  }
+
+  .image {
+    object-position: 43% center;
+  }
+
+  .shade {
+    background: linear-gradient(0deg, rgb(17 17 17 / 96%) 0%, rgb(17 17 17 / 82%) 42%, rgb(17 17 17 / 8%) 100%);
+  }
+
+  .copy {
+    width: 100%;
+    margin: 0;
+    padding: 7rem var(--page-gutter) 2.5rem;
+  }
+}

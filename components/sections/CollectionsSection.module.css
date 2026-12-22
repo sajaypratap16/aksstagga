@@ -1,0 +1,91 @@
+.section {
+  padding: 0 var(--page-gutter) clamp(5rem, 8vw, 7rem);
+  background: var(--color-cosmic-latte);
+}
+
+.inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+.inner > div:first-child {
+  margin-bottom: 1.2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1vw, 1rem);
+}
+
+.card {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: var(--color-espresso);
+  color: var(--color-warm-ivory);
+}
+
+.cardLink { position: absolute; inset: 0; display: block; color: inherit; }
+
+.card img {
+  object-fit: cover;
+  transition: transform 700ms var(--ease-standard);
+}
+
+.card:hover img {
+  transform: scale(1.045);
+}
+
+.shade {
+  position: absolute;
+  inset: 30% 0 0;
+  background: linear-gradient(0deg, rgb(17 17 17 / 78%), transparent);
+}
+
+.caption {
+  position: absolute;
+  right: 1rem;
+  bottom: 0.85rem;
+  left: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  color: var(--color-warm-ivory);
+  font-family: var(--font-family-display);
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  line-height: 1.1;
+}
+
+.caption svg {
+  width: 1rem;
+  min-width: 1rem;
+  height: 1rem;
+  color: var(--color-champagne-gold);
+  transition: transform var(--duration-normal) var(--ease-standard);
+}
+
+.card:hover .caption svg {
+  transform: translateX(4px);
+}
+
+@media (max-width: 760px) {
+  .grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 0.75rem;
+    margin-inline: calc(var(--page-gutter) * -1);
+    padding: 0 var(--page-gutter) 0.75rem;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-mocha-cream) transparent;
+  }
+
+  .card {
+    flex: 0 0 min(76vw, 23rem);
+    aspect-ratio: 3 / 4;
+    scroll-snap-align: start;
+  }
+}

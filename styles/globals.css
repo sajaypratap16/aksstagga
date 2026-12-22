@@ -1,0 +1,149 @@
+:root {
+  color-scheme: light;
+
+  --color-cosmic-latte: #fff8e7;
+  --color-mocha-cream: #d8c1a5;
+  --color-deep-burgundy: #511629;
+  --color-obsidian: #111111;
+  --color-espresso: #241711;
+  --color-champagne-gold: #c69a59;
+  --color-warm-ivory: #f8edda;
+  --color-muted-wine: #702638;
+  --color-wine-rose: #8f485b;
+  --color-wine-gradient: linear-gradient(118deg, #360215 0%, #511629 52%, #8f485b 100%);
+  --color-on-surface: #1e1c12;
+  --color-on-surface-variant: #524346;
+  --color-surface-container: #f4eddd;
+  --color-surface-container-low: #faf3e2;
+  --color-outline: #d7c1c4;
+
+  --color-brand: var(--color-deep-burgundy);
+  --color-brand-contrast: var(--color-warm-ivory);
+  --color-background: var(--color-cosmic-latte);
+  --color-background-subtle: var(--color-mocha-cream);
+  --color-surface-dark: var(--color-obsidian);
+  --color-surface-espresso: var(--color-espresso);
+  --color-text: var(--color-on-surface);
+  --color-text-muted: var(--color-on-surface-variant);
+  --color-text-on-dark: var(--color-warm-ivory);
+  --color-accent: var(--color-champagne-gold);
+  --color-border: var(--color-mocha-cream);
+  --color-focus: var(--color-champagne-gold);
+
+  --font-family-sans: "Inter", var(--font-montserrat), Arial, sans-serif;
+  --font-family-serif: "EB Garamond", var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-family-display: var(--font-family-serif);
+  --font-family-brand: var(--font-family-serif);
+  --font-family-body: var(--font-family-sans);
+  --font-family-mono: monospace;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-display: clamp(2.75rem, 6vw, 4.5rem);
+  --font-size-headline-lg: 3rem;
+  --font-size-headline-md: 2rem;
+  --font-size-headline-sm: 1.5rem;
+  --font-size-body-lg: 1.125rem;
+  --font-size-body-md: 0.9375rem;
+  --font-size-body-sm: 0.8125rem;
+  --letter-spacing-label: 0.15em;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+  --content-width: 90rem;
+  --content-width-reading: 44rem;
+  --page-gutter: clamp(1rem, 4vw, 4rem);
+  --section-space: clamp(4rem, 9vw, 9rem);
+
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-pill: 0;
+
+  --duration-fast: 180ms;
+  --duration-normal: 360ms;
+  --duration-slow: 700ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 1rem;
+  text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-champagne-gold);
+  color: var(--color-obsidian);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

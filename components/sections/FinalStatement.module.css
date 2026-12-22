@@ -1,0 +1,70 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(3.8rem, 7vw, 6.5rem) var(--page-gutter) 0;
+  background: var(--color-wine-gradient);
+  color: var(--color-warm-ivory);
+}
+
+.ornament {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.45;
+  background-image: url("/images/finale-ornament-left.webp"), url("/images/finale-ornament-right.webp");
+  background-position: left center, right center;
+  background-repeat: no-repeat;
+  background-size: clamp(6rem, 14vw, 11.5rem) 100%;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 58rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.content h2 {
+  margin: 0 0 1.4rem;
+  color: var(--color-warm-ivory);
+  font-family: var(--font-family-display);
+  font-size: clamp(2.35rem, 5vw, 4.4rem);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.08;
+}
+
+.wordmark {
+  display: flex;
+  max-width: 38rem;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  margin: clamp(2rem, 4vw, 3rem) auto 2rem;
+  color: var(--color-champagne-gold);
+}
+
+.wordmark span {
+  flex: 1;
+  height: 1px;
+  background: rgb(198 154 89 / 72%);
+}
+
+.wordmark p {
+  margin: 0;
+  font-family: var(--font-family-brand);
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  letter-spacing: 0.3em;
+}
+
+@media (max-width: 520px) {
+  .ornament {
+    opacity: 0.35;
+    background-size: 5.5rem 100%;
+  }
+
+  .wordmark p {
+    letter-spacing: 0.2em;
+  }
+}
